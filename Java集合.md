@@ -18,9 +18,9 @@
 1. LinkedList内部维护一个Entry实例的双向循环链表:private transient Entry<E> header = new Entry<E>(null, null, null),每个Entry实例包含前后元素的引用:Entry<E> next,Entry<E> previous.
 1. 具体API查看JDK源码
 1. 特点：
-* 1. 随机访问速度较慢。查找一个元素需要heander元素开始一个一个遍历
-* 2. 适合于在链表中间需要频繁进行插入和删除操作
-* 3. 非线程安全
+* 1.随机访问速度较慢。查找一个元素需要heander元素开始一个一个遍历
+* 2.适合于在链表中间需要频繁进行插入和删除操作
+* 3.非线程安全
 
 
 ## Queue
