@@ -13,18 +13,7 @@
 ### Vector
 1. Verctor是ArrayList的线程安全版,和ArrayList基本一致,大部分方法使用同步关键字synchronized修饰。
 ### LinkedList
-1. LinkedList内部维护一个Entry实例的双向列表,每个Entry实例包含前后元素的引用,内部类Entry源码为：
-private static class Entry<E> {
-	E element;
-	Entry<E> next;
-	Entry<E> previous;
-
-	Entry(E element, Entry<E> next, Entry<E> previous) {
-	    this.element = element;
-	    this.next = next;
-	    this.previous = previous;
-	}
-}
+1. LinkedList内部维护一个Entry实例的双向列表:private transient Entry<E> header = new Entry<E>(null, null, null),每个Entry实例包含前后元素的引用:Entry<E> next,Entry<E> previous.
 ## Queue
 ### PriorityQueue
 #  Map
