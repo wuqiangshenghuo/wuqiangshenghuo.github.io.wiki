@@ -33,4 +33,5 @@
 ### LinkedHashMap
 1. LinkedHashMap继承了HashMap,除了拥有HashMap的结构外内部外维护一个双向链表private transient Entry<K,V> header,用来记录访问顺序或插入顺序。内部类Entry增加before,after属性,当accessOrder为true时,插入或访问元素时将该元素放在header元素前面
 ### HashTable
+1. HashTable和HashMap数据结构基本一致,区别于HashTable大多数方法使用同步关键字synchronized修饰。
 ### TreeMap
