@@ -27,6 +27,9 @@
 ### PriorityQueue
 #  Map
 ###  HashMap
+1. HashMap是数组和链表的结合体,内部维护transient Entry[] table数组,每个数组元素作为链表的头部元素。Entry实例持有链表中下一元素的引用.数组默认容量为16,默认加载因子0.75,当容量超过临界值时将发生扩容 resize(2 * table.length)。
+1. set(key,value):先将key的hash值与table.length按位与运算得出key将存放的下标位置,然后遍历该下标位置的链表,通过equals方法比较key,若存在则覆盖value值,若不存在则将新键值对放入链表头部。get(key)方法同理
 ### LinkedHashMap
+1. LinkedHashMap继承了HashMap,除了拥有HashMap的结构外内部外维护一个双向链表private transient Entry<K,V> header,用来记录访问顺序或插入顺序。内部类Entry增加before,after属性,当accessOrder为true时,插入或访问元素时将该元素放在header元素前面
 ### HashTable
 ### TreeMap
