@@ -1,7 +1,9 @@
 # Collection
 ## Set
 ### HashSet 
+1. HashSet内部维护一个HashMap: private transient HashMap<E,Object> map,add元素时将值作为key存入到HashMap中,因此,HashSet是无序的不可重复集
 ### LinkedHashSet
+1. LinkedHashSet继承HashSet,不过内部维护HashMap为LinkedHashMap。因此,LinkedHashSet是有序的不可重复集。
 ### TreeSet
 ## List
 ### ArrayList
